@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <title>Your ZOO</title>
+</head>
+
+<body>
+    <div class="nav">
+        <a href="index.html" class="logo">
+            <img src="images/phoenix.svg" alt="Your ZOO Logo">
+            <span class="brand-name">Your <span>ZOO</span></span>
+        </a>
+        <div class="links-1" id="links-1">
+            <a href="./html/signup.html">SIGNUP</a>
+            <a href="./html/login.html">LOGIN</a>
+        </div>
+        <div class="links-2" id="links-2" style="display: none; position: relative;">
+            <h2 style="display: inline;"></h2>
+            <i class="fa fa-shopping-cart" id="cart-icon"
+                style="font-size: 27px; cursor: pointer; margin: 5px 2px; position: relative;">
+                <span id="count" style="display: none;">1</span>
+            </i>
+            <div id="cart"
+                style="position: absolute; background-color: green; top: 46px; width: 220px; text-align: center; right: 0; border-radius: 0px 0px 6px 6px; display: none; padding: 10px;">
+                <h2>cart</h2>
+                <div id="cart-items"></div>
+                <a href="./html/products.html"
+                    style="display: block; margin-top: 8px; color: white; background: darkgreen; padding: 5px; border-radius: 4px;">Products</a>
+            </div>
+            <a id="logout" href="#">LOGOUT</a>
+        </div>
+    </div>
+
+    <div id="container">
+
+    </div>
+
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>
